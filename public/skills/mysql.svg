@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120" role="img" aria-hidden="true">
+  <rect width="160" height="120" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <g transform="translate(30 24)" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 6c-20 0-36 8-36 18s16 18 36 18 36-8 36-18-16-18-36-18z"/>
+    <path d="M14 36v20c0 6 16 12 36 12s36-6 36-12V36"/>
+    <text x="50" y="68" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">MySQL</text>
+  </g>
+</svg>
